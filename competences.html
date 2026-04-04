@@ -4,108 +4,117 @@
     <meta charset="UTF-8">
     <title>Compétences - Dan Jordan</title>
 
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
     <style>
         body {
-            font-family: Arial, sans-serif;
+            font-family: 'Poppins', sans-serif;
             margin: 0;
             padding: 0;
-            background-color: #f5f5f5;
+            background: #0f0f0f;
+            color: #e6e6e6;
         }
 
-        header {
-            background-color: #333;
-            padding: 15px 0;
-        }
-
-        nav ul {
-            list-style: none;
-            margin: 0;
-            padding: 0;
-            text-align: center;
-        }
-
-        nav ul li {
-            display: inline-block;
-            margin: 0 20px;
-        }
-
-        nav ul li a {
-            color: white;
+        /* BOUTON RETOUR */
+        .retour {
+            display: block;
+            text-align: left;
+            margin-bottom: 20px;
+            color: #4da6ff;
             text-decoration: none;
             font-size: 18px;
+            font-weight: 600;
         }
 
-        nav ul li a:hover {
+        .retour:hover {
             text-decoration: underline;
         }
 
+        /* CONTAINER */
         .container {
             max-width: 800px;
             margin: 80px auto;
-            background: white;
+            background: #1a1a1a;
             padding: 40px;
-            border-radius: 10px;
-            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            border-radius: 12px;
+            box-shadow: 0 0 25px rgba(0,0,0,0.5);
         }
 
-        h1 {
+        /* TITRE */
+        .titre-page {
             text-align: center;
-            margin-bottom: 40px;
+            font-size: 32px;
+            color: #4da6ff;
+            margin-bottom: 30px;
+            font-weight: 600;
         }
 
-        h2 {
-            color: #333;
-            margin-top: 30px;
-            margin-bottom: 15px;
-            border-left: 4px solid #4da6ff;
-            padding-left: 10px;
+        /* BLOCS */
+        .block {
+            background: #222;
+            padding: 25px;
+            border-radius: 10px;
+            margin-bottom: 25px;
+            transition: 0.3s;
         }
 
-        ul.skills {
-            font-size: 18px;
-            line-height: 1.8;
+        .block:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 0 20px rgba(0,0,0,0.6);
+        }
+
+        .block h2 {
+            margin: 0 0 10px;
+            color: #4da6ff;
+            font-size: 22px;
+        }
+
+        .block ul {
+            margin: 0;
             padding-left: 20px;
+            line-height: 1.7;
+            font-size: 18px;
+            color: #cccccc;
         }
     </style>
 </head>
 
 <body>
 
-<header>
-    <nav>
-        <ul>
-            <li><a href="index.html">Accueil</a></li>
-            <li><a href="competences.html">Compétences</a></li>
-            <li><a href="projet.html">Projets</a></li>
-            <li><a href="experiences.html">Expériences</a></li>
-            <li><a href="contact.html">Contact</a></li>
-        </ul>
-    </nav>
-</header>
-
 <div class="container">
-    <h1>Mes Compétences</h1>
 
-    <h2>Compétences Techniques</h2>
-    <ul class="skills">
-        <li>Systèmes d’exploitation : Debian</li>
-        <li>Installation : GLPI, Minecraft, Windows 11</li>
-        <li>Virtualisation : Machines virtuelles (VM), Windows Server</li>
-        <li>Manipulation du terminal (commandes Linux)</li>
-        <li>Services réseaux : Serveur web (Apache), LDAP, DNS</li>
-        <li>Utilisation de PhpStorm</li>
-        <li>Notions de sécurité de base</li>
-    </ul>
+    <!-- BOUTON RETOUR -->
+    <a href="index.html" class="retour">Retour</a>
 
-    <h2>Compétences Personnelles</h2>
-    <ul class="skills">
-        <li>Esprit d’équipe</li>
-        <li>Polyvalence</li>
-        <li>Ponctualité</li>
-        <li>Communication</li>
-        <li>Esprit d’écoute</li>
-        <li>Sens du service</li>
-    </ul>
+    <!-- TITRE DE LA PAGE -->
+    <div class="titre-page">Compétences</div>
+
+    <!-- BLOC TECHNIQUE -->
+    <div class="block">
+        <h2>Compétences Techniques</h2>
+        <ul>
+            <li>Systèmes d’exploitation : Debian</li>
+            <li>Installation : GLPI, Minecraft, Windows 11</li>
+            <li>Virtualisation : VM, Windows Server</li>
+            <li>Commandes Linux</li>
+            <li>Services réseaux : Apache, LDAP, DNS</li>
+            <li>Utilisation de PhpStorm</li>
+            <li>Notions de sécurité</li>
+        </ul>
+    </div>
+
+    <!-- BLOC PERSONNEL -->
+    <div class="block">
+        <h2>Compétences Personnelles</h2>
+        <ul>
+            <li>Esprit d’équipe</li>
+            <li>Polyvalence</li>
+            <li>Ponctualité</li>
+            <li>Communication</li>
+            <li>Écoute</li>
+            <li>Sens du service</li>
+        </ul>
+    </div>
 
 </div>
 
